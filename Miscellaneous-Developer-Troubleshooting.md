@@ -10,6 +10,13 @@ Yes - make clean-custom will remove the .o, .c files as well as the executables 
 
 For a list of files that SHOULDNT end up in this repository, refer to the individual files within pdfgrader/program/Makefile.am. 
 
+### Where is the code responsible for the end of the setup process? 
+
+There's a function in System.vala called update_question_sets(int num_tests). This is the last step in the chain of functions that formally ends the NEW setup process introduced in 2.0. From there, we call createQuestionmenuItems(), which can only be done after the examPagesPerTest has been updated. 
+
+createQuestionMenuItems() will then generate all the submenu items for the Question menu and also setup the callbacks. After that, everything should be good to go. 
+
+
 ### Are there coding conventions!
 
 Yes!!! Thank you so much for asking - they should be front and center on the README. Please stick to these as much as humanly possible, it helps make our already large and chaotic codebase a lot easier to parse. 
