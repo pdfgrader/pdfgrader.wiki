@@ -18,3 +18,6 @@ You most likely need to just go in and `chmod +x ./installDependencies.sh` it an
 
 ### Scripts run, but getting errors
 This never happened to us during testing, but there is a list of programs used in the make/installation process. Check the sidebar. 
+
+### Is there Mac support? 
+Somehow, none of the developers have access to MacOS machines. Hopefully it works - you're welcome to try and report back to us if anything breaks. 
