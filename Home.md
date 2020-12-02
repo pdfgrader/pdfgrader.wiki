@@ -2,7 +2,7 @@ Welcome to the home of the PDFGrader 2.0 project.
 
 # Getting Started
 
-Head over to the [installation guide](Installing PDFGrader)
+Head over to the [[Installing PDFGrader]] page, as that will have most of the content you need. 
 
 # Development
 
