@@ -1,8 +1,6 @@
 Code Documentation
 
 - [[Workflow]]
-  - [[Workflow#make]]
-  - [[Workflow#development]]
 - [[Main classes and functions]]  
   - [[ExamImage]]
   - [[Export]]
