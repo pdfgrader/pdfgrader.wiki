@@ -16,6 +16,9 @@ There's a function in System.vala called update_question_sets(int num_tests). Th
 
 createQuestionMenuItems() will then generate all the submenu items for the Question menu and also setup the callbacks. After that, everything should be good to go. 
 
+### WTF all my progress on my branch is randomly gone after I switched back to it from master
+
+Run ./maintain.sh instead of make dummy 
 
 ### Are there coding conventions!
 
